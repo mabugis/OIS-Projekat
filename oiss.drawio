@@ -1,0 +1,147 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Aoj7v28fiSFj0OaqTlYZ">
+    <mxGraphModel dx="2508" dy="2804" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;dashed=1;" value="" vertex="1">
+          <mxGeometry height="640" width="1020" x="450" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-40" edge="1" parent="1" source="ZhnIwtcUwl8D7FuON5BT-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="ZhnIwtcUwl8D7FuON5BT-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-41" connectable="0" parent="ZhnIwtcUwl8D7FuON5BT-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="HTTPS&amp;nbsp;&lt;div&gt;(TLS 1.2+)&lt;/div&gt;&lt;div&gt;&amp;nbsp;REST / JSON&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.3056" y="1" as="geometry">
+            <mxPoint x="-17" y="-34" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="620" width="380" x="20" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="90" width="320" x="45" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="140" width="620" x="20" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;span style=&quot;font-size: 13px;&quot;&gt;1. KLIJENTSKI SLOJ&lt;/span&gt;&lt;div style=&quot;font-size: 13px;&quot;&gt;(Prezentacijski sloj)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="280" x="70" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;p dir=&quot;ltr&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="200" width="330" x="40" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="155" width="330" x="40" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;dashed=1;dashPattern=8 4 1 4;" value="" vertex="1">
+          <mxGeometry height="175" width="460" x="990" y="772.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;p dir=&quot;ltr&quot;&gt;&lt;b&gt;Frontend Web Aplikacija (React SPA)&lt;/b&gt;&lt;/p&gt;&lt;ul dir=&quot;ltr&quot;&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Pristup bez instalacije&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Responsive UI (Desktop/Tablet)&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Prikaz za 5 uloga: Klijent, Koordinator, Operater, Inspektor, Administrator&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="175" width="346" x="30" y="222.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-11" edge="1" parent="1" source="ZhnIwtcUwl8D7FuON5BT-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="ZhnIwtcUwl8D7FuON5BT-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&#xa;&lt;p dir=&quot;ltr&quot;&gt;&lt;b&gt;Web Preglednici&lt;/b&gt;&lt;/p&gt;&lt;ul dir=&quot;ltr&quot;&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Google Chrome, Microsoft Edge, Mozilla Firefox&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;(HTML5 / CSS3 / JavaScript)&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="30" width="300" x="50" y="492.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;p dir=&quot;ltr&quot;&gt;&lt;b&gt;Komunikacijski klijent&lt;/b&gt;&lt;/p&gt;&lt;ul dir=&quot;ltr&quot;&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;HTTPS (TLS 1.2+) | JSON / Multipart&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="300" x="53" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="530" width="420" x="510" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="CLOUD OKRUŽENJE (Produkcijski hosting sistema DroneInspect)" vertex="1">
+          <mxGeometry height="30" width="620" x="565" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;p dir=&quot;ltr&quot;&gt;&lt;b&gt;Napomene o komunikaciji i sigurnosti:&lt;/b&gt;&lt;/p&gt;&lt;ul dir=&quot;ltr&quot;&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Sva eksterna i interna komunikacija je šifrirana (TLS 1.2+ / SSL).&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Velike multimedijalne datoteke se čuvaju u Object Storage-u radi brzine baze.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="680" x="-30" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;b&gt;2. APLIKACIJSKI SLOJ (Backend)&lt;/b&gt;&lt;br/&gt;ASP.NET Core (C#) — Modularni monolit" vertex="1">
+          <mxGeometry height="50" width="385" x="527.5" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Autentifikacija i kontrola pristupa (RBAC)" vertex="1">
+          <mxGeometry height="30" width="346" x="547" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&#xa;Zahtjevi, resursi i kalendar rasporeda&#xa;&#xa;" vertex="1">
+          <mxGeometry height="50" width="370" x="535" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&#xa;Upravljanje multimedijom (Foto / 4K Video)&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="360" x="540" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&#xa;Stručna analiza i AI integracija&#xa;&#xa;" vertex="1">
+          <mxGeometry height="50" width="432.5" x="480" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&#xa;Generisanje i verzioniranje PDF izvještaja&#xa;&#xa;" vertex="1">
+          <mxGeometry height="30" width="360" x="527.5" y="492.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&#xa;Statusi, obavještenja i Audit Log&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="410" x="492.5" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="530" width="400" x="1020" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&#xa;&lt;b&gt;3. PODATKOVNI SLOJ&lt;/b&gt;&#xa;(Hibridna pohrana podataka)&#xa;&#xa;" vertex="1">
+          <mxGeometry height="30" width="420" x="1015" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="VANJSKI SERVISI" vertex="1">
+          <mxGeometry height="30" width="470" x="965" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="200" width="346" x="1052" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&#xa;&lt;p dir=&quot;ltr&quot;&gt;&lt;b&gt;Relaciona baza podataka (PostgreSQL)&lt;/b&gt;&lt;/p&gt;&lt;ul dir=&quot;ltr&quot;&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Korisnici, uloge, klijenti, objekti&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Zahtjevi, inspekcije, rasporedi&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Dronovi, operateri, nalazi&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Metapodaci fajlova i Audit log&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="30" width="520" x="965" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="175" width="346" x="1052" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;p dir=&quot;ltr&quot;&gt;&lt;b&gt;Object Storage (Azure Blob / Amazon S3)&lt;/b&gt;&lt;/p&gt;&lt;ul dir=&quot;ltr&quot;&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Fotografije visoke rezolucije&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Sirovi 4K videozapisi (bez gubitka)&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Odobreni PDF izvještaji&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Dnevni backup i replikacija&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="490" x="980" y="532.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="120" width="385" x="1027.5" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;p dir=&quot;ltr&quot;&gt;&lt;b&gt;Vanjski AI servis (Computer Vision)&lt;/b&gt;&lt;/p&gt;&lt;ul dir=&quot;ltr&quot;&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;Preliminarna detekcija oštećenja&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;(Isključivo na zahtjev inspektora)&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="460" x="970" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-45" edge="1" parent="1" source="ZhnIwtcUwl8D7FuON5BT-17" style="endArrow=classic;startArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="ZhnIwtcUwl8D7FuON5BT-36" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.7685" as="geometry">
+            <mxPoint x="840" y="550" as="sourcePoint" />
+            <mxPoint x="890" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-46" connectable="0" parent="ZhnIwtcUwl8D7FuON5BT-45" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="TTCP / SSL&lt;div&gt;&amp;nbsp;SQL (ORM)&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3811" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-47" edge="1" parent="1" source="ZhnIwtcUwl8D7FuON5BT-17" style="endArrow=classic;startArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="ZhnIwtcUwl8D7FuON5BT-37" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.5444" as="geometry">
+            <mxPoint x="840" y="540" as="sourcePoint" />
+            <mxPoint x="890" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-48" connectable="0" parent="ZhnIwtcUwl8D7FuON5BT-47" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="HTTPS SDK&amp;nbsp;&lt;div&gt;Multipart&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2957" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-49" edge="1" parent="1" source="ZhnIwtcUwl8D7FuON5BT-38" style="endArrow=classic;startArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="ZhnIwtcUwl8D7FuON5BT-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="840" y="780" as="sourcePoint" />
+            <mxPoint x="890" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-50" connectable="0" parent="ZhnIwtcUwl8D7FuON5BT-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="HTTPS REST API&lt;div&gt;&amp;nbsp;(Slika -&amp;gt; JSON prijedlog | ≤ 30s)&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.5282" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZhnIwtcUwl8D7FuON5BT-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=26;fontColor=#1B1F24;" value="Arhitektura informacionog sistema DroneInspect&lt;br&gt;Troslojna (3-tier) klijent–server arhitektura | Modularni monolit u Cloud okruženju" vertex="1">
+          <mxGeometry height="30" width="1080" x="180" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
