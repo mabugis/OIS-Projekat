@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="ChatGPT">
   <diagram name="DroneInspect HCAI" id="0">
-    <mxGraphModel dx="3366" dy="2342" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1480" pageHeight="1120" math="0" shadow="0">
+    <mxGraphModel dx="2831" dy="1995" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1480" pageHeight="1120" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -151,7 +151,7 @@
             <mxPoint x="605" y="36" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="VW2t1pF2w7iZDr51H6t3-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Siguan&amp;nbsp; upload putem SAS URL-a" vertex="1">
+        <mxCell id="VW2t1pF2w7iZDr51H6t3-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Siguran&amp;nbsp; upload putem SAS URL-a" vertex="1">
           <mxGeometry height="30" width="280" x="620" y="60" as="geometry" />
         </mxCell>
         <mxCell id="VW2t1pF2w7iZDr51H6t3-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;dashed=1;" value="" vertex="1">
