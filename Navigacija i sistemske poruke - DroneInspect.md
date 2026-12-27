@@ -157,18 +157,8 @@ Poruke navode ishod i narednu radnju. Prikaz greške uz polje ostaje vidljiv do 
 ## 5. Orijentacija i naredni korak
 
 - **Lokacija.** Iznad sadržaja prikazati putanju „Pregled inspekcija > DI-024 > Stručna provjera“. Aktivna stavka menija ima tekstualnu i vizuelnu oznaku. Naslov i oznaka inspekcije ostaju vidljivi pri promjeni kartice.
-- **Stanje.** Uz status prikazati tekst i po potrebi ikonu. Boja je dodatni signal. Klijent vidi pojednostavljeni status iz tabele 29, a interni korisnici vide operativni status prema ovlaštenju.
+- **Stanje.** Uz status prikazati tekst i po potrebi ikonu. Boja je dodatni signal. Klijent vidi pojednostavljeni status, a interni korisnici vide operativni status prema ovlaštenju.
 - **Naredni korak.** Istaknuti jednu glavnu dozvoljenu radnju, npr. „Započni stručnu obradu“. Ako radnja nije dostupna, navesti razlog i šta treba dopuniti. Za čekanje prikazati ko ili šta je sljedeće na redu kada je taj podatak poznat.
 - **Povratak.** „Nazad na pregled“ vraća prethodne filtere i poziciju liste. Odustajanje od obrasca s izmjenama traži potvrdu. Prečice vode na iste provjerene ekrane.
 - **Pristupačnost.** Koristiti jasne nazive kontrola, vidljiv fokus, dovoljan kontrast i rad tastaturom. Poruke greške povezati s poljima, a promjene statusa najaviti čitaču ekrana. U dijalogu zadržati fokus i vratiti ga na pokretač nakon zatvaranja.
 - **Stručna kontrola.** Uz AI-018 prikazati „Preliminarni AI prijedlog — Neprovjereno“, originalnu fotografiju i označeno područje. Pouzdanost, ako postoji, služi kao pomoćni indikator. Odluka inspektora i izvorni prijedlog čuvaju se odvojeno s korisnikom i vremenom. Odgođeni, odbijeni i neprovjereni prijedlozi ne ulaze u završni izvještaj.
-
-## 6. Pravila za prototip i provjeru
-
-1. Provjeriti svih pet uloga prijavom i direktnim otvaranjem nedozvoljene putanje. Pristup se provjerava na serveru pri svakom zahtjevu.
-2. Proći DI-024 od zahtjeva do preuzimanja PDF-a. Provjeriti da se pri pregledu kartice status ne mijenja i da se potvrđivanje nalaza razlikuje od odobravanja izvještaja.
-3. Simulirati grešku učitavanja F-118, nedostupan AI servis, neuspjelo spremanje AI-018 i grešku pohrane PDF-a. Provjeriti oporavak i odsustvo neodobrenog sadržaja kod klijenta.
-4. Provjeriti izmjenu kategorije, odbijanje i odgodu AI prijedloga te ručni unos. Pri odobrenoj verziji provjeriti da ispravka čuva historiju.
-5. Provjeriti navigaciju tastaturom, fokus u dijalozima, najavu poruka i razumljivost statusa bez oslanjanja na boju.
-
-Prijedlog treba uskladiti s prototipom, specifikacijom ulaza i izvještaja te testnim scenarijima. Status „Odgođeno“ koristi se prema zajedničkim UI/UX smjernicama kao stanje čekanja nove provjere; potrebno ga je uskladiti s enumeracijom i pravilima pohrane pri implementaciji.
