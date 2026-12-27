@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="bs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DroneInspect prototip</title>
+<style>
+:root{--navy:#0f2c44;--teal:#00727f;--bg:#f2f6f9;--line:#dbe4ea;--mut:#5b7083;--amb:#fff0d6;--ambt:#85520a;--ok:#dcf4e8;--okt:#17663f;--red:#a83232}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 "Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--navy)}
+header{background:var(--navy);color:#fff;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:12px 28px}
+header b{font-size:21px;margin-right:28px}header a{color:#b9cbda;text-decoration:none;padding:8px 12px;border-radius:6px}header a.on{background:var(--teal);color:#fff}
+#role{margin-left:auto}main{max-width:1180px;margin:auto;padding:22px 24px}section{display:none}section.on{display:block}
+h1{margin:0;font-size:27px}h2{font-size:18px;margin:0 0 12px}.sub{color:var(--mut);margin:2px 0 18px}
+.box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:16px;overflow-x:auto}
+.two{display:grid;grid-template-columns:2fr 1fr;gap:16px}@media(max-width:800px){.two{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:11px 8px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600}
+.tag{display:inline-block;padding:3px 11px;border-radius:20px;font-weight:600;font-size:13px;background:#e6eef3}.w{background:var(--amb);color:var(--ambt)}.g{background:var(--ok);color:var(--okt)}.r{background:#fde8e8;color:var(--red)}
+button,.btn{font:600 14px inherit;font-family:inherit;border:1px solid var(--teal);background:#fff;color:var(--teal);border-radius:7px;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+.p{background:var(--teal);color:#fff}.d{border-color:var(--red);color:var(--red)}button:disabled{opacity:.45;cursor:not-allowed}button.sel{outline:3px solid var(--navy)}
+:focus-visible{outline:3px solid #e9a13b}.row{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+label{display:block;font-weight:600;margin:12px 0 4px}input,select,textarea{font:inherit;width:100%;padding:9px;border:1px solid #b8c8d4;border-radius:7px}input[type=radio]{width:auto}label.in{display:inline;font-weight:400;margin-right:16px}
+.bad{border:2px solid var(--red)}.err{color:var(--red);margin:4px 0}
+.photo{position:relative;height:330px;border-radius:8px;background:repeating-linear-gradient(0deg,transparent 0 33px,#94a59f 33px 35px),repeating-linear-gradient(90deg,transparent 0 78px,#94a59f 78px 80px),#c5cec6}
+.photo svg{position:absolute;left:44%;top:22%}.mark{position:absolute;left:40%;top:17%;width:120px;height:200px;border:3px dashed #ffb62e}.mark span{background:var(--navy);color:#fff;padding:3px 8px;position:absolute;top:-28px;left:-3px;white-space:nowrap}.off .mark{display:none}
+#toast{position:fixed;bottom:20px;right:20px;background:var(--navy);color:#fff;padding:13px 18px;border-radius:8px;display:none}
+</style></head><body>
+<header><b>DroneInspect</b><a href="#pregled">Inspekcije</a><a href="#zahtjev">Novi zahtjev</a><a href="#ai">AI prijedlog</a><a href="#odluka">Odluka inspektora</a><a href="#izvjestaj">Izvještaji</a><span id="role"></span></header>
+<main>
+<section id="pregled" data-role="Tehnički inspektor">
+<h1>Pregled inspekcija</h1><p class="sub">Inspekcije dodijeljene za stručnu obradu</p>
+<div class="box row"><input id="q" style="max-width:320px" placeholder="Pretraži po oznaci ili objektu" aria-label="Pretraga"><select id="f" style="max-width:220px" aria-label="Status"><option value="">Svi statusi</option><option>U stručnoj obradi</option><option>Zakazana</option><option>Završena</option></select></div>
+<div class="box"><table><thead><tr><th>Inspekcija</th><th>Objekat</th><th>Dio</th><th>Termin</th><th>Status</th><th></th></tr></thead><tbody id="list">
+<tr><td>I-018</td><td>DI-024</td><td>Fasada</td><td>22.12.2026. 10:00</td><td><span class="tag w" id="s18">U stručnoj obradi</span></td><td><a class="btn p" href="#ai">Otvori</a></td></tr>
+<tr><td>I-019</td><td>DI-031</td><td>Krov</td><td>29.12.2026. 09:00</td><td><span class="tag">Zakazana</span></td><td></td></tr>
+<tr><td>I-012</td><td>DI-007</td><td>Oboje</td><td>03.12.2026. 11:00</td><td><span class="tag g">Završena</span></td><td></td></tr></tbody></table><p id="none" hidden>Nema inspekcija za ovu pretragu. Promijenite oznaku ili status.</p></div>
+</section>
+
+<section id="zahtjev" data-role="Klijent">
+<h1>Novi zahtjev za inspekciju</h1><p class="sub">Polja označena zvjezdicom (*) su obavezna.</p>
+<form class="box" id="form" style="max-width:720px" novalidate>
+<label for="o">Objekat *</label><select id="o"><option>DI-024, Primjer ulica 14, Sarajevo</option></select>
+<label>Dio objekta za pregled *</label><label class="in"><input type="radio" name="d"> Krov</label><label class="in"><input type="radio" name="d" checked> Fasada</label><label class="in"><input type="radio" name="d"> Oboje</label>
+<label for="rz">Razlog pregleda *</label><input id="rz" data-req="Unesite razlog pregleda." value="Uočeno oštećenje fasade">
+<label for="op">Opis zahtjeva *</label><textarea id="op" rows="3" data-req="Opišite problem.">Na vanjskom zidu objekta uočena je pukotina.</textarea>
+<label for="k">Kontakt za dolazak *</label><input id="k" data-req="Unesite kontakt za dolazak." maxlength="150">
+<label for="t">Željeni termin (neobavezno)</label><input id="t" placeholder="DD.MM.GGGG. HH:mm">
+<p class="row"><button class="p">Pošalji zahtjev</button><button type="button" onclick="say('Nacrt je sačuvan.')">Sačuvaj nacrt</button><button type="button" onclick="location.hash='pregled'">Otkaži</button></p>
+</form>
+</section>
+
+<section id="ai" data-role="Tehnički inspektor">
+<h1>Pregled AI prijedloga</h1><p class="sub">Inspekcija I-018, objekat DI-024, fasada iznad ulaza B</p>
+<div class="two"><div class="box"><h2>Izvorni snimak F-118</h2><div class="photo" id="ph"><svg width="50" height="160"><path d="M25 0C5 40 45 60 22 95S35 130 25 160" stroke="#27403d" stroke-width="6" fill="none"/></svg><div class="mark"><span>AI oznaka AI-018</span></div></div>
+<p class="row"><button onclick="ph.classList.toggle('off')">Prikaži ili sakrij AI oznaku</button><span>Dodatni snimci: F-119, F-120</span></p></div>
+<div class="box"><h2>Prijedlog AI-018</h2><span class="tag w st">Neprovjereno</span><p>Predložena kategorija<br><b style="font-size:21px">Potencijalna pukotina</b></p><p>Pouzdanost modela: 73 %<br><meter min="0" max="100" value="73" style="width:100%"></meter></p><p class="sub">Pouzdanost je pomoćni podatak i ne zamjenjuje stručnu procjenu.</p><a class="btn p" href="#odluka">Donesi odluku</a></div></div>
+</section>
+
+<section id="odluka" data-role="Tehnički inspektor">
+<h1>Odluka inspektora</h1><p class="sub">Prijedlog AI-018 na snimku F-118: potencijalna pukotina</p>
+<div class="box" style="max-width:760px"><p>Status: <span class="tag w st">Neprovjereno</span></p>
+<div class="row" id="acts"><button data-s="Prihvaćeno">Prihvati</button><button data-s="Ispravljeno">Ispravi</button><button class="d" data-s="Odbijeno">Odbij</button><button data-s="Odgođeno">Odgodi</button><button data-s="Ručni unos">Ručno dodaj oštećenje</button></div>
+<div id="cat" hidden><label for="c">Kategorija oštećenja *</label><select id="c"><option value="">Odaberite kategoriju</option><option>Pukotina na fasadi</option><option>Otpadanje žbuke</option><option>Trag vlage</option></select></div>
+<label for="n">Obrazloženje ili opis nalaza</label><textarea id="n" rows="3">Vertikalna pukotina iznad ulaza B, na strani prema dvorištu.</textarea><p class="err" id="e" role="alert"></p>
+<p class="row"><button class="p" id="save" disabled>Sačuvaj odluku</button><button class="p" id="conf" disabled>Potvrdi nalaz</button><button id="undo" disabled>Poništi odluku</button></p>
+<p class="sub">Nalaz ulazi u izvještaj tek nakon radnje „Potvrdi nalaz“.</p></div>
+</section>
+
+<section id="izvjestaj" data-role="Tehnički inspektor">
+<h1>Izvještaji</h1><p class="sub">IZV-018, verzija v1.0, inspekcija I-018</p>
+<div class="two"><div class="box"><h2>Pregled izvještaja <span class="tag w" id="rs">Nacrt</span></h2><table><tr><th>Objekat</th><td>DI-024, poslovni objekat</td></tr><tr><th>Zahtjev</th><td>Z-0241</td></tr><tr><th>Datum pregleda</th><td>22.12.2026.</td></tr></table><h2 style="margin-top:18px">Potvrđeni nalazi</h2><div id="find"></div><h2 style="margin-top:18px">Snimak F-118 (ilustracija)</h2><div class="photo" style="height:180px;max-width:340px"><svg width="50" height="160" style="top:5%"><path d="M25 0C5 40 45 60 22 95S35 130 25 160" stroke="#27403d" stroke-width="6" fill="none"/></svg></div></div>
+<div class="box"><h2>Radnje</h2><p id="why"></p><p class="row"><button class="p" id="ap">Odobri izvještaj</button><button id="dl" disabled onclick="say('Simulacija: u sistemu se ovdje preuzima PDF.')">Preuzmi PDF</button></p>
+<div id="ask" hidden><p>Odobrena verzija se više ne može mijenjati. Odobriti IZV-018?</p><p class="row"><button class="p" id="yes">Da, odobri</button><button onclick="ask.hidden=true">Otkaži</button></p></div></div></div>
+</section>
+</main><div id="toast" role="status"></div>
+<script>
+const $=id=>document.getElementById(id),all=s=>[...document.querySelectorAll(s)];
+let choice='',finding='',approved=false,timer;
+function say(m){const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(timer);timer=setTimeout(()=>t.style.display='none',2500)}
+function route(){const h=location.hash.slice(1)||'pregled';all('section').forEach(s=>{s.classList.toggle('on',s.id==h);if(s.id==h)$('role').textContent=s.dataset.role});all('header a').forEach(a=>a.classList.toggle('on',a.hash=='#'+h));report();scrollTo(0,0)}
+function filter(){let n=0;all('#list tr').forEach(r=>{r.hidden=!(r.textContent.toLowerCase().includes($('q').value.toLowerCase())&&r.textContent.includes($('f').value));if(!r.hidden)n++});$('none').hidden=n>0}
+$('q').oninput=$('f').onchange=filter;
+$('form').onsubmit=e=>{e.preventDefault();all('.err:not(#e)').forEach(x=>x.remove());let first;all('[data-req]').forEach(i=>{const bad=!i.value.trim();i.classList.toggle('bad',bad);if(bad){i.insertAdjacentHTML('afterend','<p class="err">'+i.dataset.req+'</p>');first=first||i}});if(first)first.focus();else say('Zahtjev Z-0241 je zaprimljen.')};
+function status(s){all('.st').forEach(x=>{x.textContent=s;x.className='tag st '+({'Neprovjereno':'w','Odgođeno':'w','Odbijeno':'r'}[s]||'g')})}
+all('#acts button').forEach(b=>b.onclick=()=>{choice=b.dataset.s;all('#acts button').forEach(x=>x.classList.toggle('sel',x==b));$('cat').hidden=!['Ispravljeno','Ručni unos'].includes(choice);$('save').disabled=false;$('e').textContent=''});
+$('save').onclick=()=>{if(!$('cat').hidden&&!$('c').value){$('e').textContent='Odaberite kategoriju oštećenja.';return}status(choice);finding='';$('conf').disabled=['Odbijeno','Odgođeno'].includes(choice);$('undo').disabled=false;say('Odluka je sačuvana: '+choice+'.')};
+$('conf').onclick=()=>{finding=$('cat').hidden?'Pukotina na fasadi':$('c').value;$('conf').disabled=true;say('Nalaz N-018-01 je potvrđen.');location.hash='izvjestaj'};
+$('undo').onclick=()=>{if(approved){say('Izvještaj je odobren. Potrebna je nova verzija.');return}choice=finding='';status('Neprovjereno');all('#acts button').forEach(x=>x.classList.remove('sel'));$('cat').hidden=true;['save','conf','undo'].forEach(i=>$(i).disabled=true);say('Odluka je poništena.')};
+function report(){const d=$('find');d.textContent=finding?'N-018-01, '+finding+', snimak F-118. '+$('n').value:'Još nema potvrđenih nalaza.';$('ap').disabled=!finding||approved;$('why').textContent=approved?'Izvještaj je odobren i dostupan klijentu.':finding?'Provjerite sadržaj prije odobravanja.':'Za odobravanje prvo potvrdite nalaz na ekranu „Odluka inspektora“.'}
+$('ap').onclick=()=>$('ask').hidden=false;
+$('yes').onclick=()=>{approved=true;$('ask').hidden=true;$('dl').disabled=false;for(const i of ['rs','s18']){$(i).textContent=i=='rs'?'Odobren':'Završena';$(i).className='tag g'}report();say('Izvještaj IZV-018 je odobren.')};
+onhashchange=route;route();
+</script></body></html>
